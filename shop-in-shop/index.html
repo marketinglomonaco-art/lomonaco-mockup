@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop in Shop · Lo Monaco</title>
+<meta name="claude:search" content="Presentación del concepto Shop in Shop «Un lugar para descansar» de Lo Monaco: un espacio de marca con dos camas dentro de tiendas de distribuidores. Diapositivas verticales en granate y gris con renders de los conceptos A (lineal de pared) y B (isla), planos de 5 m lineales y una propuesta de experiencia con café, totebags, folleto y aroma de marca. Dossier comercial, propuesta de retail y PLV.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300..800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --acc: #7c1919; --acc-d: #5e1212; --bg: #F6F6F6; --ink: #1d1d1f; --suave: #6b6b6b; --linea: #e2e2e2; --card: #ececec;
+  --font: 'Albert Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --serif: 'Playfair Display', Georgia, serif;
+}
+* { box-sizing: border-box; }
+html { scroll-snap-type: y mandatory; scroll-behavior: smooth; }
+body { margin: 0; font: 400 18px/1.5 var(--font); color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+h1, h2, .serif { font-family: var(--serif); font-style: italic; font-weight: 600; letter-spacing: -.01em; margin: 0; }
+h1 { font-size: clamp(44px, 6.2vw, 96px); line-height: 1.02; }
+h2 { font-size: clamp(32px, 3.8vw, 58px); line-height: 1.08; }
+h3 { font: 700 20px/1.25 var(--font); margin: 0 0 8px; }
+p { margin: 0 0 14px; }
+.eyebrow { font: 700 12px/1.2 var(--font); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); margin-bottom: 18px; }
+
+/* Diapositivas */
+.s { position: relative; min-height: 100vh; scroll-snap-align: start; display: flex; flex-direction: column; justify-content: center; padding: 72px 6vw; overflow: hidden; }
+.s-in { width: 100%; max-width: 1320px; margin: 0 auto; }
+.s--acc { background: var(--acc); color: #fff; }
+.s--acc .eyebrow { color: rgba(255,255,255,.75); }
+.s--dark { background: #000; color: #fff; }
+.num { position: absolute; right: 6vw; bottom: 28px; font: 600 12px/1 var(--font); letter-spacing: .14em; color: var(--suave); }
+.s--acc .num, .s--foto .num { color: rgba(255,255,255,.7); }
+.marca { position: absolute; left: 6vw; bottom: 28px; height: 14px; opacity: .9; }
+
+/* Foto a sangre con velo negro y texto blanco */
+.s--foto { color: #fff; justify-content: flex-end; }
+.s--foto > img.fondo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.s--foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.72) 0%, rgba(0,0,0,.35) 45%, rgba(0,0,0,.15) 100%); }
+.s--foto .s-in { position: relative; z-index: 1; }
+.s--foto .eyebrow { color: rgba(255,255,255,.85); }
+.s--foto .num, .s--foto .marca { z-index: 1; }
+
+/* Rejillas */
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.dos--txt { grid-template-columns: 5fr 7fr; }
+.tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.cuatro { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.foto { border-radius: 14px; overflow: hidden; background: var(--card); }
+.foto img { width: 100%; height: 100%; object-fit: cover; }
+.foto--169 { aspect-ratio: 16/9; }
+.foto--43 { aspect-ratio: 4/3; }
+.foto--1 { aspect-ratio: 1/1; }
+.pie { font-size: 13px; color: var(--suave); margin-top: 10px; }
+
+.card { background: #fff; border-radius: 14px; padding: 26px 24px; }
+.card p { color: #444; font-size: 16px; margin: 0; }
+.card ul { margin: 6px 0 0; padding-left: 18px; color: #444; font-size: 16px; }
+.card li { margin-bottom: 4px; }
+.card .k { font: 700 11px/1 var(--font); letter-spacing: .14em; text-transform: uppercase; color: var(--acc); margin-bottom: 12px; }
+.s--acc .card { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); }
+.s--acc .card p, .s--acc .card li { color: rgba(255,255,255,.88); }
+.s--acc .card .k { color: #fff; }
+
+.lista { list-style: none; padding: 0; margin: 22px 0 0; }
+.lista li { break-inside: avoid; position: relative; padding: 12px 0 12px 30px; border-top: 1px solid var(--linea); }
+.lista li:last-child { border-bottom: 1px solid var(--linea); }
+.lista li::before { content: ""; position: absolute; left: 4px; top: 21px; width: 9px; height: 9px; border-radius: 50%; background: var(--acc); }
+.lista b { font-weight: 700; }
+
+.datos { display: flex; gap: 48px; margin-top: 36px; flex-wrap: wrap; }
+.datos b { display: block; font: 600 italic 44px/1 var(--serif); color: var(--acc); }
+.datos span { font-size: 14px; color: var(--suave); }
+
+.tag { display: inline-block; font: 700 13px/1 var(--font); letter-spacing: .1em; text-transform: uppercase; background: var(--acc); color: #fff; padding: 9px 14px; border-radius: 999px; margin-bottom: 20px; }
+
+table.cmp { width: 100%; border-collapse: collapse; margin-top: 28px; font-size: 16px; background: #fff; border-radius: 14px; overflow: hidden; }
+.cmp th, .cmp td { text-align: left; padding: 16px 20px; border-bottom: 1px solid var(--linea); vertical-align: top; }
+.cmp thead th { background: var(--acc); color: #fff; font-weight: 700; }
+.cmp tbody th { font-weight: 700; width: 22%; color: var(--suave); font-size: 14px; letter-spacing: .04em; }
+.cmp tr:last-child td, .cmp tr:last-child th { border-bottom: 0; }
+
+.pasos { counter-reset: p; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-top: 34px; }
+.pasos div { counter-increment: p; background: #fff; border-radius: 14px; padding: 22px 20px; font-size: 15px; color: #444; }
+.pasos div::before { content: counter(p, decimal-leading-zero); display: block; font: 600 italic 30px/1 var(--serif); color: var(--acc); margin-bottom: 12px; }
+.pasos b { display: block; color: var(--ink); font-size: 16px; margin-bottom: 4px; }
+
+/* Navegación */
+.nav { position: fixed; right: 22px; top: 50%; transform: translateY(-50%); z-index: 20; display: flex; flex-direction: column; gap: 9px; }
+.nav a { width: 8px; height: 8px; border-radius: 50%; background: rgba(0,0,0,.22); display: block; }
+.nav a.on { background: var(--acc); }
+.nav.claro a { background: rgba(255,255,255,.45); }
+.nav.claro a.on { background: #fff; }
+
+@media (max-width: 900px) {
+  .lista { columns: 1 !important; }
+  html { scroll-snap-type: none; }
+  .s { min-height: auto; padding: 64px 20px 72px; }
+  .s--foto { min-height: 80vh; }
+  .dos, .dos--txt, .tres, .cuatro, .pasos { grid-template-columns: 1fr; gap: 24px; }
+  .nav { display: none; }
+  .num { right: 20px; } .marca { left: 20px; }
+  .cmp th, .cmp td { padding: 12px; font-size: 14px; }
+}
+@media print {
+  html { scroll-snap-type: none; }
+  .s { page-break-after: always; min-height: 100vh; }
+  .nav { display: none; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav" aria-label="Diapositivas"></nav>
+
+<!-- 1 · Portada -->
+<section class="s s--foto">
+  <img class="fondo" src="img/b-tienda-logo.webp" alt="Isla Lo Monaco en el centro de una tienda de muebles">
+  <div class="s-in">
+    <img src="img/logo-blanco.svg" alt="LOMONACO" style="height:26px;margin-bottom:34px">
+    <div class="eyebrow">Concepto Shop in Shop · Dossier</div>
+    <h1>Un lugar<br>para descansar</h1>
+    <p style="max-width:560px;margin-top:22px;font-size:20px;color:rgba(255,255,255,.9)">Un espacio propio de Lo Monaco dentro de la tienda del distribuidor: dos camas para probar, el colchón abierto por dentro y un trato que el cliente recuerda.</p>
+  </div>
+  <span class="num">01</span>
+</section>
+
+<!-- 2 · Por qué -->
+<section class="s">
+  <div class="s-in dos">
+    <div>
+      <div class="eyebrow">El punto de partida</div>
+      <h2>Que el cliente reconozca la marca en cualquier tienda</h2>
+      <p style="margin-top:22px;color:#444">Hoy nuestros colchones conviven con los de otras marcas en la misma exposición. El Shop in Shop crea un rincón propio, con nuestra imagen, donde el cliente prueba, entiende qué lleva el colchón por dentro y sale sabiendo que ha estado en Lo Monaco.</p>
+      <div class="datos">
+        <div><b>1996</b><span>Fabricación nacional</span></div>
+        <div><b>+750.000</b><span>Clientes</span></div>
+        <div><b>5 m</b><span>Lineales por espacio</span></div>
+      </div>
+    </div>
+    <ul class="lista">
+      <li><b>Visibilidad.</b> Un punto granate que se ve desde los pasillos.</li>
+      <li><b>Prueba.</b> Dos camas montadas, listas para tumbarse.</li>
+      <li><b>Producto por dentro.</b> El corte de cada colchón en una urna, para tocar los materiales.</li>
+      <li><b>Mismo espacio en todas las tiendas.</b> Un kit cerrado que se monta igual en cada distribuidor.</li>
+      <li><b>Experiencia.</b> Café, regalo y algo para llevarse a casa.</li>
+    </ul>
+  </div>
+  <img class="marca" src="img/logo-granate.svg" alt="">
+  <span class="num">02</span>
+</section>
+
+<!-- 3 · Qué incluye -->
+<section class="s">
+  <div class="s-in">
+    <div class="eyebrow">Elementos del concepto</div>
+    <h2>Qué lleva cada espacio</h2>
+    <div class="cuatro" style="margin-top:34px">
+      <div class="card"><div class="k">Conjunto 1 · Tope de gama</div><h3>Pack completo</h3><ul><li>Colchón Gran Natura</li><li>Canapé</li><li>Cabecero</li><li>Almohadas, edredón y protector</li></ul></div>
+      <div class="card"><div class="k">Conjunto 2</div><h3>Colchón y base</h3><ul><li>Colchón de la gama Natura</li><li>Base</li><li>Cabecero</li><li>Almohadas</li></ul></div>
+      <div class="card"><div class="k">PLV de cada colchón</div><h3>Para entenderlo</h3><ul><li>Manta y salvapiés granate con el logo</li><li>Tótem con la maqueta de materiales</li></ul></div>
+      <div class="card"><div class="k">PLV de marca</div><h3>Para reconocerlo</h3><ul><li>Imágenes aspiracionales</li><li>Logo corpóreo</li><li>Decoración mínima: alfombra y una mesita</li></ul></div>
+    </div>
+  </div>
+  <img class="marca" src="img/logo-granate.svg" alt="">
+  <span class="num">03</span>
+</section>
+
+<!-- 4 · Planos -->
+<section class="s">
+  <div class="s-in dos dos--txt">
+    <div>
+      <div class="eyebrow">Implantación</div>
+      <h2>Dos composiciones, 5 metros lineales</h2>
+      <ul class="lista">
+        <li><b>Contra pared.</b> Las dos camas en paralelo con el cabecero a la pared. Una mesita a un lado y el tótem al otro.</li>
+        <li><b>Sin pared.</b> Las camas cabecero con cabecero, en isla. Se ve desde los dos lados del pasillo, con un tótem a cada lado.</li>
+        <li><b>Superficie:</b> 5 × 2,3 m en las dos versiones.</li>
+      </ul>
+    </div>
+    <div class="foto" style="background:#fff;padding:14px"><img src="img/planos.webp" alt="Planos de las composiciones contra pared y sin pared" style="object-fit:contain"></div>
+  </div>
+  <img class="marca" src="img/logo-granate.svg" alt="">
+  <span class="num">04</span>
+</section>
+
+<!-- 5 · Concepto A portada -->
+<section class="s s--acc">
+  <div class="s-in dos">
+    <div>
+      <span class="tag" style="background:#fff;color:var(--acc)">Concepto A</span>
+      <h1 style="font-size:clamp(40px,5vw,78px)">El lineal de marca</h1>
+      <p style="margin-top:22px;font-size:20px;color:rgba(255,255,255,.9)">Un mueble de pared con dos huecos de cama y una columna granate central con el logo. Ordenado, reconocible y fácil de replicar en cualquier tienda.</p>
+    </div>
+    <div class="foto foto--1"><img src="img/a-frontal.webp" alt="Concepto A: lineal de pared con dos camas y columna granate central"></div>
+  </div>
+  <img class="marca" src="img/logo-blanco.svg" alt="">
+  <span class="num">05</span>
+</section>
+
+<!-- 6 · Concepto A detalle -->
+<section class="s">
+  <div class="s-in">
+    <div class="eyebrow">Concepto A · Cómo funciona</div>
+    <h2>Producto a la vista y materiales en la mano</h2>
+    <div class="dos" style="margin-top:30px;gap:20px">
+      <div class="foto foto--169"><img src="img/a-urna-capas.webp" alt="Tótem granate con urna que muestra las capas del colchón"></div>
+      <div class="foto foto--169"><img src="img/a-urna-muelles.webp" alt="Urna con el corte de un colchón de muelles ensacados"></div>
+    </div>
+    <div>
+      <ul class="lista" style="columns:2;column-gap:40px;margin-top:22px">
+        <li><b>Columna central granate</b> con el logo y una mesita con lámpara entre las dos camas.</li>
+        <li><b>Laterales en madera</b> que enmarcan el espacio y lo separan del resto de la exposición.</li>
+        <li><b>Estantes superiores</b> con almohadas y nórdicos, para vender el pack completo.</li>
+        <li><b>Muestrario de materiales:</b> visco, látex, muelles ensacados y espumas, al alcance de la mano.</li>
+        <li><b>Tótem granate</b> con urna iluminada: el corte real del colchón por capas y su lámina de despiece.</li>
+        <li><b>Manta granate</b> a los pies de cada cama, que une las dos con el color de la marca.</li>
+      </ul>
+    </div>
+  </div>
+  <img class="marca" src="img/logo-granate.svg" alt="">
+  <span class="num">06</span>
+</section>
+
+<!-- 7 · Concepto B portada -->
+<section class="s s--acc">
+  <div class="s-in dos">
+    <div>
+      <span class="tag" style="background:#fff;color:var(--acc)">Concepto B</span>
+      <h1 style="font-size:clamp(40px,5vw,78px)">La isla de descanso</h1>
+      <p style="margin-top:22px;font-size:20px;color:rgba(255,255,255,.9)">Un dormitorio abierto sobre tarima de madera, en mitad de la tienda. El cliente no mira el producto: entra en él.</p>
+    </div>
+    <div class="foto foto--169"><img src="img/b-isla.webp" alt="Concepto B: isla sobre tarima con dos camas y paneles granate"></div>
+  </div>
+  <img class="marca" src="img/logo-blanco.svg" alt="">
+  <span class="num">07</span>
+</section>
+
+<!-- 8 · Concepto B detalle -->
+<section class="s">
+  <div class="s-in dos dos--txt">
+    <div>
+      <div class="eyebrow">Concepto B · Cómo funciona</div>
+      <h2>Un espacio que se ve desde toda la tienda</h2>
+      <ul class="lista">
+        <li><b>Tarima de madera clara</b> que marca el territorio Lo Monaco en el suelo.</li>
+        <li><b>Paneles granate lacados</b> con luz superior y el logo en grande.</li>
+        <li><b>Mueble central de madera</b> con hornacinas iluminadas: almohadas, el corte de un colchón y muestras de material.</li>
+        <li><b>Imágenes aspiracionales</b> de gran formato arriba y en los laterales.</li>
+        <li><b>Camas de madera natural</b> y ropa de cama en lino beige: un ambiente cálido, de dormitorio real.</li>
+        <li><b>Tótems granate</b> con urna, igual que en el concepto A.</li>
+      </ul>
+    </div>
+    <div class="foto foto--169"><img src="img/b-tienda.webp" alt="Vista general de la isla en el centro de la tienda"></div>
+  </div>
+  <img class="marca" src="img/logo-granate.svg" alt="">
+  <span class="num">08</span>
+</section>
+
+<!-- 9 · Comparativa -->
+<section class="s">
+  <div class="s-in">
+    <div class="eyebrow">A o B</div>
+    <h2>Dos maneras de estar en la tienda</h2>
+    <table class="cmp">
+      <thead><tr><th></th><th>Concepto A · El lineal de marca</th><th>Concepto B · La isla de descanso</th></tr></thead>
+      <tbody>
+        <tr><th>Implantación</th><td>Contra pared</td><td>Exenta, en isla</td></tr>
+        <tr><th>Visibilidad</th><td>Frontal, desde el pasillo principal</td><td>Desde todos los lados de la tienda</td></tr>
+        <tr><th>Protagonista</th><td>El producto y sus materiales</td><td>La sensación de dormitorio</td></tr>
+        <tr><th>Ambiente</th><td>Ordenado, de exposición</td><td>Cálido, de casa</td></tr>
+        <tr><th>Montaje</th><td>Más sencillo de replicar en cualquier tienda</td><td>Necesita espacio libre en el centro de la tienda</td></tr>
+        <tr><th>Encaja en</th><td>Tiendas con lineal de pared disponible</td><td>Tiendas grandes con zonas abiertas</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <img class="marca" src="img/logo-granate.svg" alt="">
+  <span class="num">09</span>
+</section>
+
+<!-- 10 · La pregunta -->
+<section class="s s--acc" style="text-align:center">
+  <div class="s-in" style="max-width:1000px">
+    <div class="eyebrow">Una idea más</div>
+    <h1 style="font-size:clamp(40px,5.4vw,84px)">¿Y si convertimos el punto de venta en toda una experiencia?</h1>
+    <p style="margin:30px auto 0;max-width:640px;font-size:20px;color:rgba(255,255,255,.9)">Que el cliente se tome un café, se tumbe sin prisa y se vaya a casa con algo de Lo Monaco en la mano. Un punto diferente dentro de la tienda.</p>
+  </div>
+  <img class="marca" src="img/logo-blanco.svg" alt="">
+  <span class="num">10</span>
+</section>
+
+<!-- 11 · Café -->
+<section class="s">
+  <div class="s-in dos">
+    <div>
+      <div class="eyebrow">La experiencia · 01</div>
+      <h2>Un café mientras prueba el colchón</h2>
+      <p style="margin-top:22px;color:#444">Una cafetera de cápsulas integrada en el mueble, con vasos para llevar con el logo. El cliente se queda más tiempo en el espacio y la conversación con el vendedor empieza sola.</p>
+      <ul class="lista">
+        <li><b>Cafetera</b> en una hornacina iluminada del propio mueble.</li>
+        <li><b>Vasos para llevar</b> granate con el logo: la marca sale a pasear por la tienda.</li>
+        <li><b>Galletas o pastas</b> en tarros de cristal.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="foto foto--169"><img src="img/cafe-detalle.webp" alt="Cafetera con vasos para llevar con el logo Lo Monaco"></div>
+      <div class="dos" style="gap:20px;margin-top:20px">
+        <div class="foto foto--1"><img src="img/cafe-real.webp" alt="Referencia: cafetera integrada en un mueble de dormitorio" style="object-position:center 60%"></div>
+        <div class="foto foto--1"><img src="img/cafe-premium.webp" alt="Referencia: rincón de café en un mueble granate"></div>
+      </div>
+    </div>
+  </div>
+  <img class="marca" src="img/logo-granate.svg" alt="">
+  <span class="num">11</span>
+</section>
+
+<!-- 12 · Kit para llevar -->
+<section class="s">
+  <div class="s-in">
+    <div class="eyebrow">La experiencia · 02</div>
+    <h2>Algo de Lo Monaco para llevarse a casa</h2>
+    <div class="dos" style="margin-top:34px;align-items:start">
+      <div class="foto foto--1"><img src="img/b-experiencia.webp" alt="Isla con cafetera, vasos y totebags granate con el logo"></div>
+      <div class="dos" style="gap:20px">
+        <div class="card"><div class="k">Totebag</div><p>Bolsa de tela granate con el logo, colgada en un perchero del propio espacio. El cliente la usa después: publicidad que sale de la tienda.</p></div>
+        <div class="card"><div class="k">Folleto</div><p>La gama Natura en pocas páginas: los cuatro colchones, sus capas y cómo se sienten. Para decidir en casa con calma.</p></div>
+        <div class="card"><div class="k">Bolígrafo</div><p>Con el logo. Sirve para apuntar la medida o el modelo, y se queda en casa.</p></div>
+        <div class="card"><div class="k">Regalos</div><p>Café y bolsa como detalle de bienvenida. Se pueden ampliar con promociones puntuales de cada campaña.</p></div>
+      </div>
+    </div>
+  </div>
+  <img class="marca" src="img/logo-granate.svg" alt="">
+  <span class="num">12</span>
+</section>
+
+<!-- 13 · Olfativo -->
+<section class="s s--foto">
+  <img class="fondo" src="img/b-experiencia-2.webp" alt="Isla Lo Monaco con cafetera y totebags">
+  <div class="s-in" style="max-width:1320px">
+    <div class="eyebrow">La experiencia · 03</div>
+    <h2 style="max-width:760px">Un olor propio de Lo Monaco</h2>
+    <p style="max-width:620px;margin-top:18px;font-size:19px;color:rgba(255,255,255,.92)">Marketing olfativo: un aroma de marca, suave y limpio, con un difusor discreto en el espacio. El mismo en todas las tiendas, para que el cliente reconozca el rincón Lo Monaco también por el olor. Se puede aplicar a los folletos y a las bolsas.</p>
+  </div>
+  <img class="marca" src="img/logo-blanco.svg" alt="">
+  <span class="num">13</span>
+</section>
+
+<!-- 14 · Distribuidor oficial -->
+<section class="s">
+  <div class="s-in dos">
+    <div class="foto foto--169"><img src="img/distribuidor.webp" alt="Placa granate de Distribuidor Oficial Lo Monaco en una fachada"></div>
+    <div>
+      <div class="eyebrow">Fuera de la tienda</div>
+      <h2>Distribuidor oficial</h2>
+      <p style="margin-top:22px;color:#444">Una placa granate en la fachada de cada tienda con Shop in Shop. Avisa desde la calle de que dentro hay un espacio Lo Monaco y da confianza al cliente antes de entrar.</p>
+    </div>
+  </div>
+  <img class="marca" src="img/logo-granate.svg" alt="">
+  <span class="num">14</span>
+</section>
+
+<!-- 15 · Próximos pasos -->
+<section class="s">
+  <div class="s-in">
+    <div class="eyebrow">Próximos pasos</div>
+    <h2>Del dossier a la tienda</h2>
+    <div class="pasos">
+      <div><b>Elegir concepto</b>A, B o los dos según el tipo de tienda.</div>
+      <div><b>Validar medidas</b>Revisar en cada distribuidor los 5 × 2,3 m.</div>
+      <div><b>Producir PLV</b>Tótems, urnas, mantas, salvapiés y logo corpóreo.</div>
+      <div><b>Kit de experiencia</b>Cafetera, vasos, totebags, bolígrafos y folleto.</div>
+      <div><b>Aroma de marca</b>Elegir el olor y el difusor.</div>
+    </div>
+  </div>
+  <img class="marca" src="img/logo-granate.svg" alt="">
+  <span class="num">15</span>
+</section>
+
+<!-- 16 · Cierre -->
+<section class="s s--acc" style="text-align:center;align-items:center">
+  <img src="img/logo-blanco.svg" alt="LOMONACO" style="height:34px;margin:0 auto 34px">
+  <h1>Un lugar para descansar</h1>
+  <p style="margin-top:20px;color:rgba(255,255,255,.85)">Concepto Shop in Shop · Lo Monaco</p>
+  <span class="num">16</span>
+</section>
+
+<script>
+(function () {
+  var ss = [].slice.call(document.querySelectorAll('.s')), nav = document.getElementById('nav');
+  ss.forEach(function (s, i) {
+    var a = document.createElement('a'); a.href = '#'; a.setAttribute('aria-label', 'Diapositiva ' + (i + 1));
+    a.onclick = function (e) { e.preventDefault(); s.scrollIntoView(); };
+    nav.appendChild(a);
+  });
+  var dots = nav.children, actual = 0;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (e.isIntersecting) {
+        actual = ss.indexOf(e.target);
+        for (var j = 0; j < dots.length; j++) dots[j].className = j === actual ? 'on' : '';
+        nav.classList.toggle('claro', e.target.classList.contains('s--acc') || e.target.classList.contains('s--foto'));
+      }
+    });
+  }, { threshold: .55 });
+  ss.forEach(function (s) { io.observe(s); });
+  document.addEventListener('keydown', function (e) {
+    var d = { ArrowDown: 1, PageDown: 1, ArrowRight: 1, ' ': 1, ArrowUp: -1, PageUp: -1, ArrowLeft: -1 }[e.key];
+    if (!d) return; e.preventDefault();
+    var n = Math.max(0, Math.min(ss.length - 1, actual + d)); ss[n].scrollIntoView();
+  });
+})();
+</script>
+</body>
+</html>
