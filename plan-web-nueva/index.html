@@ -198,7 +198,7 @@ blockquote { margin: 0 0 12px; padding: 12px 16px; border-left: 3px solid var(--
     <li><b>Qué</b>Una tienda nueva sobre WordPress y WooCommerce, la misma base que hoy, con el diseño ya aprobado y solo las piezas necesarias.</li>
     <li><b>Dónde</b>En un ordenador, fuera de internet. La web actual sigue vendiendo sin cambios hasta el día del cambio.</li>
     <li><b>Con qué</b>Claude Code, la herramienta de programación de Anthropic, dirigida por marketing. Trabaja con <span id="n-agentes">10</span> agentes; uno solo revisa.</li>
-    <li><b>Quién decide</b>Las personas. De <span id="n-total">161</span> tareas, <span id="n-PT">0</span> son del equipo o de proveedores: decisiones, validaciones y contratos.</li>
+    <li><b>Quién decide</b>Las personas. De <span id="n-total">169</span> tareas, <span id="n-PT">0</span> son del equipo o de proveedores: decisiones, validaciones y contratos.</li>
     <li><b>Dónde estamos</b><span id="n-fase">Fase 1</span>. <span id="n-hechas">0</span> tareas hechas (<span id="n-pc">0 %</span>). Todavía no se ha construido nada.</li>
     <li><b>Tiempo invertido</b><span id="n-horas">0 h</span> de trabajo registrado, repartido por fase y por departamento en la pestaña «Plan y avance».</li>
   </ul>
@@ -226,7 +226,7 @@ blockquote { margin: 0 0 12px; padding: 12px 16px; border-left: 3px solid var(--
     <li><div><b>Ensayar</b><small>Fase 13. El cambio se hace entero en el hosting nuevo, cronometrado, antes de hacerlo de verdad.</small></div></li>
     <li><div><b>Cambiar y vigilar</b><small>Fases 14 y 15. Una mañana para el cambio y varias semanas de seguimiento de ventas, errores y posiciones.</small></div></li>
   </ol>
-  <p>Son 15 fases y 161 tareas, cada una con su departamento y su responsable. Están todas en la pestaña «Plan y avance».</p>
+  <p>Son 15 fases y 169 tareas, cada una con su departamento y su responsable. Están todas en la pestaña «Plan y avance».</p>
 </section>
 
 <section>
@@ -237,7 +237,7 @@ blockquote { margin: 0 0 12px; padding: 12px 16px; border-left: 3px solid var(--
       <tr><th>Que se rompa la web que hoy vende</th><td>No se toca. Se trabaja sobre una copia en local y en un WordPress aparte. Nada se publica ni se cambia en la web real sin una orden expresa.</td></tr>
       <tr><th>Que la copia escriba a clientes o cobre</th><td>La copia trae pedidos y clientes reales, así que está aislada: no envía correos, no cobra y no habla con Odoo ni con las plataformas de anuncios.</td></tr>
       <tr><th>Que la IA se equivoque</th><td>Todo lo construido pasa por un revisor independiente que no conoce el proyecto, por las pruebas y por el visto bueno de cada departamento. Hay historial de cambios para deshacer cualquier paso.</td></tr>
-      <tr><th>Perder posiciones en Google</th><td>Las direcciones de las páginas no cambian. Se migran las 882 redirecciones actuales, se rastrea la web entera antes de publicar y se siguen las posiciones durante ocho semanas.</td></tr>
+      <tr><th>Perder posiciones en Google</th><td>Las direcciones de las páginas no cambian. Las categorías y las medidas se tratan una a una (apartado 4). Se migran las 882 redirecciones actuales, se rastrea la web entera antes de publicar y se siguen las posiciones durante ocho semanas.</td></tr>
       <tr><th>Perder pedidos, clientes o datos</th><td>La migración es un guion que se repite: se ensaya, se comparan recuentos e importes con el origen y el día del cambio se vuelve a ejecutar con lo que haya entrado.</td></tr>
       <tr><th>Que fallen Odoo o los pagos</th><td>Se prueban con un Odoo de pruebas y con las pasarelas en modo de pruebas, junto a sus proveedores. El día del cambio se hace una compra real y se comprueba que llega a Odoo.</td></tr>
       <tr><th>Que algo falle el día del cambio</th><td>Hay un plan de vuelta atrás escrito y la web antigua queda intacta para volver a ella.</td></tr>
@@ -247,8 +247,52 @@ blockquote { margin: 0 0 12px; padding: 12px 16px; border-left: 3px solid var(--
   </table></div>
 </section>
 
+<section id="seo-categorias">
+  <h2><small>4 · El SEO de las categorías</small>Las categorías y las medidas se conservan una a una</h2>
+  <p>Es la parte de la web que más cuidado necesita en el cambio. Esto es lo que hay hoy, sacado de la copia de la web actual, y lo que se hace con cada cosa.</p>
+
+  <h3>Qué hay hoy: 44 categorías de producto</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Grupo</th><th>Cuántas</th><th>Cuáles</th></tr></thead>
+    <tbody>
+      <tr><th>Por tipo de producto</th><td class="num-c">6</td><td>Colchones, canapé, bases, almohadas, packs y otros.</td></tr>
+      <tr><th>Por tecnología</th><td class="num-c">3</td><td>Colchones visco, colchones de látex y colchones de muelles.</td></tr>
+      <tr><th>Por forma de pago</th><td class="num-c">2</td><td>Colchones financiados y colchones contra reembolso.</td></tr>
+      <tr><th>Colchones por medida</th><td class="num-c">12</td><td>90×190, 90×200, 105×190, 105×200, 135×180, 135×190, 140×200, 150×190, 150×200, 160×200, 180×200 y 200×200.</td></tr>
+      <tr><th>Canapés por medida</th><td class="num-c">11</td><td>Las mismas medidas, salvo 140×200.</td></tr>
+      <tr><th>Almohadas por medida</th><td class="num-c">4</td><td>70, 75, 90 y 135 cm.</td></tr>
+      <tr><th>Sin contenido o fuera de Google</th><td class="num-c">6</td><td>Ofertas, servicios, descatalogado, sofás, textil y liquidación.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Las 38 primeras son las que trabajan en Google. Cada una tiene una dirección corta en la raíz (por ejemplo <b>/colchon-150-x-190/</b>), un texto propio de entre 1.400 y 5.200 caracteres y, todas menos una, título y descripción escritos a mano.</p>
+
+  <h3>Qué se hace con cada elemento</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Elemento</th><th>En la web nueva</th></tr></thead>
+    <tbody>
+      <tr><th>Dirección (URL)</th><td>Idéntica, letra por letra. Ninguna de las 38 cambia ni se redirige.</td></tr>
+      <tr><th>Páginas por medida</th><td>Las 27 siguen siendo páginas propias. La maqueta resolvía las medidas de canapé y de almohada con un selector dentro de la ficha; eso se mantiene como ayuda al cliente, pero no sustituye a las páginas.</td></tr>
+      <tr><th>Título y descripción</th><td>Se traen tal cual de la web actual, categoría por categoría. Solo se corrige el título roto de «almohadas 90».</td></tr>
+      <tr><th>Texto de la categoría</th><td>Se trae íntegro. La plantilla nueva le reserva su sitio en la página.</td></tr>
+      <tr><th>Encabezado principal (H1)</th><td>Se añade. Hoy falta en 28 categorías: todas las de medida y la de canapé. Es una mejora, no un cambio de contenido.</td></tr>
+      <tr><th>Productos que muestra</th><td>Los mismos. Las 12 categorías de colchón por medida se rellenan hoy solas según la medida de cada producto; esa regla se reproduce.</td></tr>
+      <tr><th>Indexación y canonical</th><td>Igual que hoy: las 38 abiertas a Google y cada una como su propia versión canónica. Los filtros y la paginación no crean direcciones duplicadas.</td></tr>
+      <tr><th>Enlaces internos</th><td>Cada medida queda enlazada desde su categoría principal, el menú y las fichas de producto, para que ninguna quede aislada.</td></tr>
+      <tr><th>Datos para Google</th><td>Migas de pan y lista de productos como datos estructurados, y todas en el mapa del sitio.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Cómo se comprueba</h3>
+  <ol>
+    <li><b>Antes de construir:</b> una ficha SEO de cada categoría con su dirección, título, descripción, encabezado, texto, canonical e indexación. Es la referencia.</li>
+    <li><b>Antes de publicar:</b> comparación automática, categoría por categoría, de la web actual contra la nueva. Tiene que coincidir todo salvo el encabezado que se añade. Si una no coincide, no se publica.</li>
+    <li><b>Después del cambio:</b> seguimiento de clics y posiciones por categoría y por medida durante ocho semanas.</li>
+  </ol>
+  <p class="nota-doc">Lo que falta: los clics y las consultas de cada categoría en Search Console. Con ese acceso se fija la línea de partida para comparar después. Y queda por decidir qué se hace con las 6 categorías sin contenido.</p>
+</section>
+
 <section>
-  <h2><small>4 · El reparto</small>Qué hace la IA y qué hacen las personas</h2>
+  <h2><small>5 · El reparto</small>Qué hace la IA y qué hacen las personas</h2>
   <div class="scroll"><table>
     <thead><tr><th>Quién</th><th>Tareas</th><th>Qué le toca</th></tr></thead>
     <tbody>
@@ -261,14 +305,14 @@ blockquote { margin: 0 0 12px; padding: 12px 16px; border-left: 3px solid var(--
 </section>
 
 <section>
-  <h2><small>5 · Los agentes</small>Diez agentes: un coordinador, ocho especialistas y un revisor</h2>
+  <h2><small>6 · Los agentes</small>Diez agentes: un coordinador, ocho especialistas y un revisor</h2>
   <p>Un agente es una sesión de la IA con un encargo acotado y sus propias instrucciones. Repartir el trabajo así tiene dos ventajas: cada uno se centra en una sola labor, y el que revisa no ha visto cómo se hizo lo que revisa.</p>
   <ul class="agentes" id="agentes-doc"></ul>
   <p class="nota-doc" style="margin-top:12px">El primer análisis y el plan los hizo el coordinador. El analista estudia ahora los plugins uno a uno; el resto de especialistas entra cuando se apruebe la lista y empiece la construcción. El estado de cada uno se actualiza en esta página.</p>
 </section>
 
 <section>
-  <h2><small>6 · Las instrucciones</small>Qué «prompts» se usan</h2>
+  <h2><small>7 · Las instrucciones</small>Qué «prompts» se usan</h2>
   <p>No hay un único prompt. Las instrucciones tienen tres niveles, y los dos primeros están escritos en archivos del proyecto, así que se pueden leer y corregir.</p>
 
   <h3>Nivel 1 · Reglas permanentes del proyecto</h3>
@@ -396,7 +440,7 @@ blockquote { margin: 0 0 12px; padding: 12px 16px; border-left: 3px solid var(--
 </section>
 
 <section>
-  <h2><small>7 · El seguimiento</small>Cómo se ve el avance</h2>
+  <h2><small>8 · El seguimiento</small>Cómo se ve el avance</h2>
   <ul>
     <li><b>Tareas.</b> Cada una se marca al terminarla. El porcentaje de arriba sale de ahí, no de una estimación.</li>
     <li><b>Agentes.</b> Se ve cuál está trabajando y en qué.</li>
@@ -407,13 +451,13 @@ blockquote { margin: 0 0 12px; padding: 12px 16px; border-left: 3px solid var(--
 </section>
 
 <section>
-  <h2><small>8 · La situación</small>Qué está hecho y qué falta por decidir</h2>
+  <h2><small>9 · La situación</small>Qué está hecho y qué falta por decidir</h2>
   <h3>Hecho</h3>
   <ul>
     <li>Diseño aprobado, con la maqueta bloqueada y una copia sellada como referencia.</li>
     <li>Copia de seguridad completa de la web actual.</li>
     <li>Primer análisis de la web actual: SEO, contenidos, seguridad, pedidos y pagos.</li>
-    <li>Plan con 15 fases y 161 tareas, y los diez agentes definidos.</li>
+    <li>Plan con 15 fases y 169 tareas, y los diez agentes definidos.</li>
     <li>WordPress limpio para la web nueva, en local.</li>
     <li>Copia de la web actual montada en local y aislada: no envía correos ni cobra.</li>
   </ul>
@@ -545,11 +589,11 @@ const FASES = [
  { t: 'Construir el diseño', d: 'La maqueta aprobada, convertida en bloques editables.', k: [
   ['b-01','dis','C','Cabecera, menú, franja superior y pie'],
   ['b-02','dis','C','Portada: banner, franja de valores, los cuatro colchones, test, opiniones, compromisos, packs y dudas'],
-  ['b-03','dis','C','Categoría de colchones, por tipo y por medida'],
+  ['b-03','dis','C','Categoría de colchones, por tipo y por medida','Con sitio para el encabezado y el texto de cada categoría.'],
   ['b-04','dis','C','Ficha de colchón: galería, compra, capas, espalda, independencia de lechos, comparador y ventajas'],
   ['b-05','dis','C','Fichas de pack con su configurador'],
   ['b-06','dis','C','Fichas de canapé, bases, almohadas, bajera y edredón'],
-  ['b-07','dis','C','Categorías de packs, canapé, bases, almohadas y complementos'],
+  ['b-07','dis','C','Categorías de packs, canapé, bases, almohadas y complementos','Incluidas las de canapé y almohada por medida.'],
   ['b-08','dis','C','Carrito, pago y pedido confirmado'],
   ['b-09','dis','C','Mi cuenta'],
   ['b-10','dis','C','Blog: portada y entrada'],
@@ -603,6 +647,14 @@ const FASES = [
   ['s-09','seo','P','Páginas de tiendas y ciudades, y ficha de Google Business'],
   ['s-10','seo','P','Plan de enlaces externos: recuperar los perdidos y conseguir nuevos'],
   ['s-11','seo','C','Rastreo completo de la web nueva antes de publicar'],
+  ['s-12','seo','C','Ficha SEO de cada una de las 44 categorías: dirección, título, descripción, encabezado, texto, canonical e indexación','Es la referencia contra la que se compara la web nueva.'],
+  ['s-13','seo','C','Traer tal cual el título, la descripción y el texto de las 38 categorías con contenido'],
+  ['s-14','seo','C','Conservar las 27 categorías por medida como páginas propias, con su dirección actual','12 de colchón, 11 de canapé y 4 de almohada. Ninguna se redirige.'],
+  ['s-15','des','C','Reproducir el relleno automático de las categorías de colchón por medida','Hoy se rellenan solas según la medida de cada producto.'],
+  ['s-16','seo','C','Enlazar cada medida desde su categoría principal, el menú y las fichas'],
+  ['s-17','seo','P','Línea de partida de Search Console por categoría: clics, impresiones y consultas','Necesita el acceso a Search Console.'],
+  ['s-18','seo','P','Decidir qué se hace con las 6 categorías sin contenido','Ofertas, servicios, descatalogado, sofás, textil y liquidación.'],
+  ['s-19','qa','C','Comparar categoría por categoría la web actual con la nueva antes de publicar','Tiene que coincidir todo salvo el encabezado que se añade.'],
  ]},
  { t: 'Contenido y producto', d: 'Textos, fotos y vídeos definitivos.', k: [
   ['t-01','con','P','Validar los textos de las fichas de los cuatro colchones'],
@@ -659,7 +711,7 @@ const FASES = [
   ['p-01','seo','C','Revisión diaria de páginas no encontradas durante dos semanas'],
   ['p-02','pag','P','Revisión diaria de pedidos y cobros durante la primera semana'],
   ['p-03','ana','C','Comparar ventas y conversión con las semanas anteriores'],
-  ['p-04','seo','C','Seguimiento semanal de posiciones durante ocho semanas'],
+  ['p-04','seo','C','Seguimiento semanal de posiciones durante ocho semanas','Con detalle por categoría y por medida.'],
   ['p-05','dir','C','Formar al equipo para editar la web sin ayuda'],
   ['p-06','pag','P','Dar de baja el hosting antiguo y las licencias que sobran'],
   ['p-07','sis','C','Borrar las copias locales que contienen datos de clientes'],
@@ -669,7 +721,7 @@ const FASES = [
 
 // Foto de los datos en el momento de publicar. Es lo que ve quien abre el enlace sin sesión; con sesión, manda la base de datos en vivo.
 const FOTO = {
-  cuando: '2026-12-21T13:23:00',
+  cuando: '2026-12-21T13:27:00',
   tareas: ['e-01','e-02','e-03','e-08','a-05','a-07','a-09','a-10','a-17','d-04'],
   agentes: [
     { id: 'coordinador', nombre: 'Coordinador', orden: 1, estado: 'en espera', finalidad: 'Habla con marketing, reparte el trabajo entre los agentes, integra los resultados y mantiene este plan al día.', ahora: 'Copia de la web actual funcionando en local y aislada' },
@@ -686,7 +738,7 @@ const FOTO = {
   // [fecha, fase, departamento, minutos, estimado]
   tiempo: [
     ['2026-12-17',1,'sis',45,1],['2026-12-17',1,'dir',30,1],['2026-12-18',2,'sis',55,1],['2026-12-18',2,'pag',25,1],['2026-12-18',2,'seo',40,1],['2026-12-18',2,'des',30,1],
-    ['2026-12-18',2,'con',15,1],['2026-12-18',2,'ana',10,1],['2026-12-18',2,'dir',25,1],['2026-12-18',1,'sis',35,1],['2026-12-18',1,'dir',70,1],['2026-12-18',1,'sis',6,0],['2026-12-21',1,'dir',9,0],['2026-12-21',1,'sis',6,0],
+    ['2026-12-18',2,'con',15,1],['2026-12-18',2,'ana',10,1],['2026-12-18',2,'dir',25,1],['2026-12-18',1,'sis',35,1],['2026-12-18',1,'dir',70,1],['2026-12-18',1,'sis',6,0],['2026-12-21',1,'dir',9,0],['2026-12-21',1,'sis',6,0],['2026-12-21',9,'seo',7,0],
   ].map(t => ({ fecha: t[0], fase: t[1], dep: t[2], min: t[3], estimado: !!t[4] })),
 };
 const fotoTxt = () => { const d = new Date(FOTO.cuando); return 'Datos del ' + d.toLocaleDateString('es-ES') + ' a las ' + d.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' }) + '. Se actualizan en cada sesión de trabajo.'; };
