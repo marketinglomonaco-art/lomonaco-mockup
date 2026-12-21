@@ -308,7 +308,7 @@ blockquote { margin: 0 0 12px; padding: 12px 16px; border-left: 3px solid var(--
   <h2><small>6 · Los agentes</small>Diez agentes: un coordinador, ocho especialistas y un revisor</h2>
   <p>Un agente es una sesión de la IA con un encargo acotado y sus propias instrucciones. Repartir el trabajo así tiene dos ventajas: cada uno se centra en una sola labor, y el que revisa no ha visto cómo se hizo lo que revisa.</p>
   <ul class="agentes" id="agentes-doc"></ul>
-  <p class="nota-doc" style="margin-top:12px">El primer análisis y el plan los hizo el coordinador. El analista estudia ahora los plugins uno a uno; el resto de especialistas entra cuando se apruebe la lista y empiece la construcción. El estado de cada uno se actualiza en esta página.</p>
+  <p class="nota-doc" style="margin-top:12px">El primer análisis y el plan los hizo el coordinador. El analista ha estudiado los plugins, la maquetación y el código propio. El resto de especialistas entra cuando se apruebe la lista y empiece la construcción. El estado de cada uno se actualiza en esta página.</p>
 </section>
 
 <section>
@@ -460,10 +460,11 @@ blockquote { margin: 0 0 12px; padding: 12px 16px; border-left: 3px solid var(--
     <li>Plan con 15 fases y 169 tareas, y los diez agentes definidos.</li>
     <li>WordPress limpio para la web nueva, en local.</li>
     <li>Copia de la web actual montada en local y aislada: no envía correos ni cobra.</li>
+    <li>Análisis de los 75 plugins instalados, de la maquetación y de las 50 reglas de negocio propias, con la tabla de purga.</li>
   </ul>
   <h3>Lo siguiente</h3>
   <ul>
-        <li>Analizar los 67 plugins uno a uno y presentar la tabla: conservar, sustituir o eliminar.</li>
+        <li>Aprobar la tabla de purga. Propone conservar 14 plugins, pasar 6 a funciones nativas, rehacer 19 en el tema o en un plugin propio, dejar 1 hasta que lo releve Odoo y eliminar 35. La web nueva arrancaría con unos 15 plugins, frente a los 67 activos de hoy.</li>
     <li>Con la tabla aprobada, empezar a construir.</li>
   </ul>
   <h3>Pendiente de decisión</h3>
@@ -721,11 +722,11 @@ const FASES = [
 
 // Foto de los datos en el momento de publicar. Es lo que ve quien abre el enlace sin sesión; con sesión, manda la base de datos en vivo.
 const FOTO = {
-  cuando: '2026-12-21T13:27:00',
-  tareas: ['e-01','e-02','e-03','e-08','a-05','a-07','a-09','a-10','a-17','d-04'],
+  cuando: '2026-12-21T13:40:00',
+  tareas: ['e-01','e-02','e-03','e-08','a-01','a-02','a-03','a-04','a-05','a-07','a-09','a-10','a-17','d-04'],
   agentes: [
     { id: 'coordinador', nombre: 'Coordinador', orden: 1, estado: 'en espera', finalidad: 'Habla con marketing, reparte el trabajo entre los agentes, integra los resultados y mantiene este plan al día.', ahora: 'Copia de la web actual funcionando en local y aislada' },
-    { id: 'analista-web-actual', nombre: 'Analista de la web actual', orden: 2, estado: 'trabajando', ahora: 'Análisis de los 67 plugins, la maquetación y el código propio, para la tabla de purga', finalidad: 'Estudia la copia: qué hace cada plugin, qué maquetación controla y qué lógica esconde. Solo lee.' },
+    { id: 'analista-web-actual', nombre: 'Analista de la web actual', orden: 2, estado: 'en espera', ahora: 'Tabla de purga: 75 plugins analizados; la web nueva arranca con unos 15', finalidad: 'Estudia la copia: qué hace cada plugin, qué maquetación controla y qué lógica esconde. Solo lee.' },
     { id: 'constructor-tema', nombre: 'Constructor del tema', orden: 3, estado: 'en espera', finalidad: 'Convierte la maqueta aprobada en el tema propio: plantillas, bloques editables y estilos.' },
     { id: 'logica-negocio', nombre: 'Lógica de negocio', orden: 4, estado: 'en espera', finalidad: 'Programa las reglas de la tienda: descuentos, regalos, cuotas, teléfono por campaña y datos de campaña.' },
     { id: 'migracion-datos', nombre: 'Migración de datos', orden: 5, estado: 'en espera', finalidad: 'Trae productos, clientes, pedidos, cupones y redirecciones, y comprueba que cuadran.' },
@@ -738,7 +739,7 @@ const FOTO = {
   // [fecha, fase, departamento, minutos, estimado]
   tiempo: [
     ['2026-12-17',1,'sis',45,1],['2026-12-17',1,'dir',30,1],['2026-12-18',2,'sis',55,1],['2026-12-18',2,'pag',25,1],['2026-12-18',2,'seo',40,1],['2026-12-18',2,'des',30,1],
-    ['2026-12-18',2,'con',15,1],['2026-12-18',2,'ana',10,1],['2026-12-18',2,'dir',25,1],['2026-12-18',1,'sis',35,1],['2026-12-18',1,'dir',70,1],['2026-12-18',1,'sis',6,0],['2026-12-21',1,'dir',9,0],['2026-12-21',1,'sis',6,0],['2026-12-21',9,'seo',7,0],
+    ['2026-12-18',2,'con',15,1],['2026-12-18',2,'ana',10,1],['2026-12-18',2,'dir',25,1],['2026-12-18',1,'sis',35,1],['2026-12-18',1,'dir',70,1],['2026-12-18',1,'sis',6,0],['2026-12-21',1,'dir',9,0],['2026-12-21',1,'sis',6,0],['2026-12-21',9,'seo',7,0],['2026-12-21',2,'des',16,0],
   ].map(t => ({ fecha: t[0], fase: t[1], dep: t[2], min: t[3], estimado: !!t[4] })),
 };
 const fotoTxt = () => { const d = new Date(FOTO.cuando); return 'Datos del ' + d.toLocaleDateString('es-ES') + ' a las ' + d.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' }) + '. Se actualizan en cada sesión de trabajo.'; };
